@@ -7,3 +7,6 @@ Our approach is to proceed primarily by example, systematically applying graphic
 
 A. Kissinger, A. Merry, B. Frot, B. Coecke, D. Quick, L. Dixon, M. Soloviev, R. Duncan, and V. Zamdzhiev. The Qu  
 site. https://sites.google.com/site/quantomatic/, 2014.
+
+zxcalc/quantomatic: Quantomatic is a tool for doing automated graph rewriting.  
+https://github.com/zxcalc/quantomatic
